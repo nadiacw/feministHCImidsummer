@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
+ 
   <!-- ✏️ What shows up in the browser tab and in link previews -->
   <title>A Feminist HCI Midsummer Symposium · 24 June 2027 · Stockholm</title>
   <meta name="description" content="Save the date: a pre-DIS 2027 feminist HCI symposium at Digital Futures, KTH, Stockholm, on 24 June 2027.">
-
+ 
   <!-- Fonts from Google Fonts:
        Inclusive Sans for text, Jersey 10 for big headings,
        Yarndings 20 (+ Charted) for cross-stitch motifs -->
@@ -27,10 +27,10 @@
       --butter: #f0cf3a;  /* lemon yellow thread (decoration only)  */
       --rose:   #f4c9dc;  /* bubblegum pink (decoration only)       */
     }
-
+ 
     * { box-sizing: border-box; }
     html, body { margin: 0; }
-
+ 
     body {
       font-family: "Inclusive Sans", system-ui, sans-serif;
       color: var(--ink);
@@ -43,18 +43,18 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
-
+ 
     a { color: var(--blue); text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
     a:hover, a:focus-visible { color: var(--madder); }
     :focus-visible { outline: 3px dashed var(--madder); outline-offset: 4px; }
-
+ 
     main, footer {
       max-width: 60rem;
       margin: 0 auto;
       padding-inline: clamp(1.25rem, 5vw, 3rem);
     }
     main { padding-top: clamp(1.5rem, 4vw, 3rem); }
-
+ 
     /* ---------- cross-stitch motif rows (Yarndings 20) ---------- */
     .motifs {
       font-family: "Yarndings 20", serif;
@@ -69,7 +69,7 @@
     .motifs span:nth-child(4n+2) { color: var(--birch); }
     .motifs span:nth-child(4n+3) { color: var(--blue); }
     .motifs span:nth-child(4n+4) { color: var(--butter); }
-
+ 
     /* ---------- small "save the date" tag, like a sewn-on label ---------- */
     .kicker {
       display: inline-block;
@@ -85,7 +85,7 @@
       transform: rotate(-2deg);
       margin: 2rem 0 1.25rem;
     }
-
+ 
     /* ---------- title ---------- */
     h1 {
       font-weight: 700;
@@ -99,7 +99,7 @@
       font-weight: 300;
       color: var(--madder);
     }
-
+ 
     /* A gentle "mis-registered thread" glitch: coloured copies of the
        text that slip out of place for a moment now and then. */
     .glitch { position: relative; display: inline-block; }
@@ -123,7 +123,7 @@
     }
     .stitched-top::before { top: 0; }
     .stitched-bottom::after { bottom: 0; }
-
+ 
     /* ---------- date + place ---------- */
     .when-where {
       display: grid;
@@ -149,7 +149,7 @@
       line-height: 1.1;
       color: var(--blue);
     }
-
+ 
     /* ---------- "work in progress" patch ---------- */
     .patch {
       background: #fdf9f0;
@@ -163,7 +163,7 @@
     }
     .patch p { margin: 0; }
     .patch strong { color: var(--madder); }
-
+ 
     .button {
       display: inline-block;
       font: inherit;
@@ -178,7 +178,7 @@
       transition: transform 0.15s;
     }
     .button:hover, .button:focus-visible { color: var(--linen); background: var(--madder); transform: rotate(-1.5deg); }
-
+ 
     /* ---------- sections ---------- */
     h2 {
       font-size: clamp(1.5rem, 1.1rem + 1.5vw, 2.1rem);
@@ -195,18 +195,18 @@
       margin-right: 0.4em;
     }
     .text { max-width: 40rem; }
-
+ 
     .two-col {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
       gap: 0 3rem;
     }
-
+ 
     /* ---------- your artwork ---------- */
     .artwork { margin: 3rem 0; }
     .artwork img { display: block; max-width: 100%; height: auto; }
     .artwork figcaption { font-size: 0.85rem; margin-top: 0.5rem; }
-
+ 
     /* ---------- woven ribbon of themes ---------- */
     .ribbon {
       margin: 3.5rem 0 0 calc(50% - 50vw); /* stretch edge to edge */
@@ -222,7 +222,7 @@
       border-top: 3px dashed var(--butter);
       border-bottom: 3px dashed var(--butter);
     }
-    .ribbon-track { display: inline-block; animation: scroll 50s linear infinite; }
+    .ribbon-track { display: inline-block; animation: scroll 90s linear infinite; }
     .ribbon-track span { padding: 0 0.9rem; }
     .ribbon-track i {
       font-style: normal;
@@ -230,19 +230,19 @@
       color: var(--butter);
     }
     @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
+ 
     /* ---------- footer ---------- */
     footer { padding-top: 3rem; padding-bottom: 2.5rem; }
     footer .motifs { margin-bottom: 1.5rem; }
     .organisers { margin: 0 0 0.5rem; }
     .small { font-size: 0.9rem; margin: 0 0 0.4rem; }
-
+ 
     /* Respect people who have asked their device for less motion */
     @media (prefers-reduced-motion: reduce) {
       .glitch::before, .glitch::after, .ribbon-track { animation: none; }
       .button { transition: none; }
     }
-
+ 
     /* Jersey 10 for the big type */
     h1, h2, .big {
       font-family: "Jersey 10", sans-serif;
@@ -255,21 +255,21 @@
     h2 { font-size: clamp(1.9rem, 1.3rem + 2vw, 2.8rem); }
   </style>
 </head>
-
+ 
 <body>
   <main>
     <!-- A row of cross-stitch flowers. Each letter is a motif in the Yarndings font:
          try swapping letters (a, c, d, e, f, g, h, I, H, y …) to change the flowers. -->
     <p class="motifs" aria-hidden="true"><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span></p>
-
+ 
     <p class="kicker">Save the date</p>
-
+ 
     <h1>
       <span class="glitch" data-text="A Feminist HCI">A Feminist HCI</span><br>
       <em>Midsummer</em><br>
       <span class="glitch" data-text="Symposium">Symposium</span>
     </h1>
-
+ 
     <div class="when-where stitched-top stitched-bottom">
       <p>
         <span class="label">When</span>
@@ -286,15 +286,15 @@
       A one-day gathering for feminist HCI researchers, designers, and practitioners,
       a few days before <a href="https://dis.acm.org/2027/">DIS 2027</a> in Stockholm.
     </p>
-
+ 
     <div class="patch" role="note">
       <p>
         <strong>This is a work in progress!</strong> Save the date for now. A program, call for participation, and registration details are coming soon.
       </p>
     </div>
-
+ 
     <a class="button" href="symposium.ics" download>＋ Add to calendar</a>
-
+ 
     <div class="two-col">
       <section>
         <h2 data-motif="H">A full day together before DIS2027</h2>
@@ -304,7 +304,7 @@
           Let's get together to discuss, craft and plot where feminist HCI goes next.
         </p>
       </section>
-
+ 
       <section>
         <h2 data-motif="g">Stay for Midsummer?</h2>
         <p class="text">
@@ -315,21 +315,27 @@
         </p>
       </section>
     </div>
-
+ 
     <div class="ribbon" aria-hidden="true">
       <div class="ribbon-track">
-        <span>queer HCI</span><i>e</i><span>matters of care</span><i>c</i>
-        <span>bodies</span><i>f</i><span>labor</span><i>e</i>
-        <span>bodily autonomy</span><i>c</i><span>more-than-human futures</span><i>f</i>
-        <span>crip HCI</span><i>e</i><span>beyond extractive AI</span><i>c</i>
+        <span>queer HCI</span><i>e</i><span>matters of care</span><i>c</i><span>situated knowledges</span><i>f</i>
+        <span>bodies</span><i>e</i><span>intimate health</span><i>c</i><span>reproductive justice</span><i>f</i>
+        <span>labor</span><i>e</i><span>ghost work</span><i>c</i><span>bodily autonomy</span><i>f</i>
+        <span>crip HCI</span><i>e</i><span>design justice</span><i>c</i><span>trans HCI</span><i>f</i>
+        <span>data feminism</span><i>e</i><span>more-than-human futures</span><i>c</i><span>diffraction</span><i>f</i>
+        <span>citation politics</span><i>e</i><span>craft &amp; making</span><i>c</i><span>speculative fabulation</span><i>f</i>
+        <span>decolonial futures</span><i>e</i><span>beyond extractive AI</span><i>c</i>
         <!-- repeated once so the ribbon loops seamlessly -->
-        <span>queer HCI</span><i>e</i><span>matters of care</span><i>c</i>
-        <span>bodies</span><i>f</i><span>labor</span><i>e</i>
-        <span>bodily autonomy</span><i>c</i><span>more-than-human futures</span><i>f</i>
-        <span>crip HCI</span><i>e</i><span>beyond extractive AI</span><i>c</i>
+        <span>queer HCI</span><i>e</i><span>matters of care</span><i>c</i><span>situated knowledges</span><i>f</i>
+        <span>bodies</span><i>e</i><span>intimate health</span><i>c</i><span>reproductive justice</span><i>f</i>
+        <span>labor</span><i>e</i><span>ghost work</span><i>c</i><span>bodily autonomy</span><i>f</i>
+        <span>crip HCI</span><i>e</i><span>design justice</span><i>c</i><span>trans HCI</span><i>f</i>
+        <span>data feminism</span><i>e</i><span>more-than-human futures</span><i>c</i><span>diffraction</span><i>f</i>
+        <span>citation politics</span><i>e</i><span>craft &amp; making</span><i>c</i><span>speculative fabulation</span><i>f</i>
+        <span>decolonial futures</span><i>e</i><span>beyond extractive AI</span><i>c</i>
       </div>
     </div>
-
+ 
     <div class="two-col">
       <section>
         <h2 data-motif="a">How to participate</h2>
@@ -337,7 +343,7 @@
           We’re planning a call for short contributions (non-archival and open access).
         </p>
       </section>
-
+ 
       <section>
         <h2 data-motif="y">Help organize?</h2>
         <p class="text">
@@ -361,3 +367,4 @@
   </footer>
 </body>
 </html>
+ 
