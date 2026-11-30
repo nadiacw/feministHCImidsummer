@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ✏️ What shows up in the browser tab and in link previews -->
+  <title>A Feminist HCI Midsummer Symposium · 24 June 2027 · Stockholm</title>
+  <meta name="description" content="Save the date: a pre-DIS 2027 feminist HCI symposium at Digital Futures, KTH, Stockholm, on 24 June 2027.">
+
+  <!-- Fonts from Google Fonts:
+       Inclusive Sans for all text, Yarndings 20 (+ Charted) for cross-stitch motifs -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Yarndings+20&family=Yarndings+20+Charted&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       🎨 COLOURS — Change these lines to re-theme the whole page.
+       ============================================================ */
+    :root {
+      --linen:  #eef6ef;  /* background (pale mint)                 */
+      --ink:    #2b2860;  /* main text (deep indigo)                */
+      --madder: #c42d6c;  /* raspberry thread                       */
+      --blue:   #4b4fc4;  /* periwinkle thread                      */
+      --birch:  #ee9a4a;  /* tangerine thread (decoration only)     */
+      --butter: #f0cf3a;  /* lemon yellow thread (decoration only)  */
+      --rose:   #f4c9dc;  /* bubblegum pink (decoration only)       */
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+
+    body {
+      font-family: "Inclusive Sans", system-ui, sans-serif;
+      color: var(--ink);
+      background-color: var(--linen);
+      /* a faint woven-linen texture made of thin crossing lines */
+      background-image:
+        repeating-linear-gradient(0deg,  rgba(75, 79, 196, 0.05) 0 1px, transparent 1px 5px),
+        repeating-linear-gradient(90deg, rgba(75, 79, 196, 0.05) 0 1px, transparent 1px 5px);
+      font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.22rem);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--blue); text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
+    a:hover, a:focus-visible { color: var(--madder); }
+    :focus-visible { outline: 3px dashed var(--madder); outline-offset: 4px; }
+
+    main, footer {
+      max-width: 60rem;
+      margin: 0 auto;
+      padding-inline: clamp(1.25rem, 5vw, 3rem);
+    }
+    main { padding-top: clamp(1.5rem, 4vw, 3rem); }
+
+    /* ---------- cross-stitch motif rows (Yarndings 20) ---------- */
+    .motifs {
+      font-family: "Yarndings 20", serif;
+      font-size: clamp(1.4rem, 1rem + 1.6vw, 2.2rem);
+      line-height: 1;
+      letter-spacing: 0.15em;
+      white-space: nowrap;
+      overflow: hidden;
+      margin: 0;
+    }
+    .motifs span:nth-child(4n+1) { color: var(--madder); }
+    .motifs span:nth-child(4n+2) { color: var(--birch); }
+    .motifs span:nth-child(4n+3) { color: var(--blue); }
+    .motifs span:nth-child(4n+4) { color: var(--butter); }
+
+    /* ---------- small "save the date" tag, like a sewn-on label ---------- */
+    .kicker {
+      display: inline-block;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 0.85rem;
+      color: var(--linen);
+      background: var(--madder);
+      padding: 0.45em 0.9em;
+      outline: 2px dashed var(--linen);
+      outline-offset: -6px;
+      transform: rotate(-2deg);
+      margin: 2rem 0 1.25rem;
+    }
+
+    /* ---------- title ---------- */
+    h1 {
+      font-weight: 700;
+      font-size: clamp(2.5rem, 1.3rem + 6vw, 5.8rem);
+      line-height: 1;
+      letter-spacing: -0.02em;
+      margin: 0 0 2rem;
+    }
+    h1 em {
+      font-style: italic;
+      font-weight: 300;
+      color: var(--madder);
+    }
+
+    /* A gentle "mis-registered thread" glitch: coloured copies of the
+       text that slip out of place for a moment now and then. */
+    .glitch { position: relative; display: inline-block; }
+    .glitch::before,
+    .glitch::after {
+      content: attr(data-text);
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      clip-path: inset(0 0 100% 0);
+    }
+    .glitch::before { color: var(--blue);  animation: slip-a 7s infinite steps(1); }
+    .glitch::after  { color: var(--birch); animation: slip-b 7s infinite steps(1); }
+    @keyframes slip-a {
+      0%, 90%, 100% { clip-path: inset(0 0 100% 0); transform: none; }
+      91% { clip-path: inset(12% 0 60% 0); transform: translate(-4px, 1px); }
+      93% { clip-path: inset(58% 0 18% 0); transform: translate(3px, 0); }
+      95% { clip-path: inset(0 0 100% 0); transform: none; }
+    }
+    @keyframes slip-b {
+      0%, 91%, 100% { clip-path: inset(0 0 100% 0); transform: none; }
+      92% { clip-path: inset(40% 0 35% 0); transform: translate(4px, -1px); }
+      94% { clip-path: inset(75% 0 5% 0);  transform: translate(-3px, 1px); }
+      96% { clip-path: inset(0 0 100% 0); transform: none; }
+    }
+
+    /* ---------- running-stitch lines ---------- */
+    .stitched-top, .stitched-bottom { position: relative; }
+    .stitched-top::before, .stitched-bottom::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0;
+      height: 3px;
+      background: repeating-linear-gradient(90deg, var(--madder) 0 14px, transparent 14px 22px);
+      border-radius: 2px;
+    }
+    .stitched-top::before { top: 0; }
+    .stitched-bottom::after { bottom: 0; }
+
+    /* ---------- date + place ---------- */
+    .when-where {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      gap: 1.5rem 3rem;
+      padding: 1.75rem 0;
+      margin: 0 0 2.5rem;
+    }
+    .when-where p { margin: 0; }
+    .label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--madder);
+      margin-bottom: 0.2rem;
+    }
+    .big {
+      display: block;
+      font-size: clamp(1.8rem, 1.2rem + 2.4vw, 2.9rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--blue);
+    }
+
+    /* ---------- "work in progress" patch ---------- */
+    .patch {
+      background: #fdf9f0;
+      border: 2px solid var(--butter);
+      outline: 2px dashed var(--butter);
+      outline-offset: -10px;
+      padding: 1.5rem 1.75rem;
+      max-width: 40rem;
+      margin: 0 0 2rem;
+      transform: rotate(-0.6deg);
+    }
+    .patch p { margin: 0; }
+    .patch strong { color: var(--madder); }
+
+    .button {
+      display: inline-block;
+      font: inherit;
+      font-weight: 700;
+      color: var(--linen);
+      background: var(--blue);
+      text-decoration: none;
+      padding: 0.75em 1.3em;
+      border-radius: 999px;
+      outline: 2px dashed var(--linen);
+      outline-offset: -6px;
+      transition: transform 0.15s;
+    }
+    .button:hover, .button:focus-visible { color: var(--linen); background: var(--madder); transform: rotate(-1.5deg); }
+
+    /* ---------- sections ---------- */
+    h2 {
+      font-size: clamp(1.5rem, 1.1rem + 1.5vw, 2.1rem);
+      line-height: 1.15;
+      margin: 3.5rem 0 1rem;
+      color: var(--ink);
+    }
+    /* a little charted flower before each heading */
+    h2::before {
+      content: attr(data-motif);
+      font-family: "Yarndings 20 Charted", serif;
+      font-weight: 400;
+      color: var(--madder);
+      margin-right: 0.4em;
+    }
+    .text { max-width: 40rem; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+      gap: 0 3rem;
+    }
+
+    /* ---------- your artwork ---------- */
+    .artwork { margin: 3rem 0; }
+    .artwork img { display: block; max-width: 100%; height: auto; }
+    .artwork figcaption { font-size: 0.85rem; margin-top: 0.5rem; }
+
+    /* ---------- woven ribbon of themes ---------- */
+    .ribbon {
+      margin: 3.5rem 0 0 calc(50% - 50vw); /* stretch edge to edge */
+      width: 100vw;
+      background: var(--blue);
+      color: var(--linen);
+      font-weight: 700;
+      font-size: 1.05rem;
+      white-space: nowrap;
+      overflow: hidden;
+      transform: rotate(-1deg);
+      padding: 0.7rem 0;
+      border-top: 3px dashed var(--butter);
+      border-bottom: 3px dashed var(--butter);
+    }
+    .ribbon-track { display: inline-block; animation: scroll 50s linear infinite; }
+    .ribbon-track span { padding: 0 0.9rem; }
+    .ribbon-track i {
+      font-style: normal;
+      font-family: "Yarndings 20", serif;
+      color: var(--butter);
+    }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ---------- footer ---------- */
+    footer { padding-top: 3rem; padding-bottom: 2.5rem; }
+    footer .motifs { margin-bottom: 1.5rem; }
+    .organisers { margin: 0 0 0.5rem; }
+    .small { font-size: 0.9rem; margin: 0; }
+
+    /* Respect people who have asked their device for less motion */
+    @media (prefers-reduced-motion: reduce) {
+      .glitch::before, .glitch::after, .ribbon-track { animation: none; }
+      .button { transition: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <!-- A row of cross-stitch flowers. Each letter is a motif in the Yarndings font:
+         try swapping letters (a, c, d, e, f, g, h, I, H, y …) to change the flowers. -->
+    <p class="motifs" aria-hidden="true"><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span><span>e</span><span>h</span><span>c</span><span>f</span></p>
+
+    <p class="kicker">Save the date</p>
+
+    <h1>
+      <span class="glitch" data-text="A Feminist HCI">A Feminist HCI</span><br>
+      <em>Midsummer</em><br>
+      <span class="glitch" data-text="Symposium">Symposium</span>
+    </h1>
+
+    <div class="when-where stitched-top stitched-bottom">
+      <p>
+        <span class="label">When</span>
+        <span class="big">24 June 2027</span>
+        Thursday · one full day, just before Midsummer
+      </p>
+      <p>
+        <span class="label">Where</span>
+        <span class="big">Digital Futures</span>
+        KTH Royal Institute of Technology, Stockholm
+      </p>
+    </div>
+
+    <!-- ✏️ PLACEHOLDER TEXT — replace with the overview you co-write -->
+    <p class="text">
+      A one-day gathering for feminist HCI researchers, designers and practitioners,
+      a few days before <a href="https://dis.acm.org/2027/">DIS 2027</a> comes to Stockholm.
+    </p>
+
+    <div class="patch" role="note">
+      <p>
+        <strong>This is a work in progress!</strong> For now we’re simply asking you to
+        save the date. The programme, the call for participation and registration are still
+        taking shape, and nothing is final yet.
+      </p>
+    </div>
+
+    <a class="button" href="symposium.ics" download>＋ Add to calendar</a>
+
+    <div class="two-col">
+      <section>
+        <h2 data-motif="H">The day, as we imagine it</h2>
+        <p class="text">
+          We’re planning one full day of panels, short workshops and conversations, with
+          lunch and fika (coffee and something sweet) included in a small registration fee.
+          Expect some stitching, some plotting about where feminist HCI goes next, and time
+          to simply be together.
+        </p>
+      </section>
+
+      <section>
+        <h2 data-motif="g">Stay for Midsummer?</h2>
+        <p class="text">
+          The next day, Friday 25 June, is Midsummer’s Eve (<i lang="sv">midsommarafton</i>),
+          one of Sweden’s best-loved celebrations. People gather outdoors in flower crowns,
+          raise a leafy maypole and dance around it, then share pickled herring, new potatoes
+          and strawberries. We hope to host a social Midsummer gathering for those who
+          want to stay.
+        </p>
+      </section>
+    </div>
+
+    <!-- 🖼️ YOUR ARTWORK
+         1. Put your image in a folder called "assets" (e.g. assets/poster.png)
+         2. Delete the two lines that say START COMMENT / END COMMENT
+         3. Write a short description of the image in alt="..." for screen-reader users
+    -->
+    <!-- START COMMENT
+    <figure class="artwork">
+      <img src="assets/poster.png" alt="Describe your artwork here">
+      <figcaption>Artwork by …</figcaption>
+    </figure>
+    END COMMENT -->
+
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>situated knowledges</span><i>e</i><span>matters of care</span><i>c</i>
+        <span>bodies</span><i>f</i><span>labour</span><i>e</i>
+        <span>bodily autonomy</span><i>c</i><span>more-than-human futures</span><i>f</i>
+        <span>citation as accountability</span><i>e</i><span>beyond extractive AI</span><i>c</i>
+        <!-- repeated once so the ribbon loops seamlessly -->
+        <span>situated knowledges</span><i>e</i><span>matters of care</span><i>c</i>
+        <span>bodies</span><i>f</i><span>labour</span><i>e</i>
+        <span>bodily autonomy</span><i>c</i><span>more-than-human futures</span><i>f</i>
+        <span>citation as accountability</span><i>e</i><span>beyond extractive AI</span><i>c</i>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <section>
+        <h2 data-motif="a">How to take part</h2>
+        <p class="text">
+          We’re planning a call for workshop contributions and position papers
+          (non-archival and open access). Details will appear here once they’re decided.
+        </p>
+      </section>
+
+      <section>
+        <h2 data-motif="y">Want to help organise?</h2>
+        <p class="text">
+          This is the first edition and we’d love more hands on the loom. If you’d like to
+          get involved, or just have ideas, reach out to
+          <a href="mailto:ncampowoytuk@gmail.com">ncampowoytuk@gmail.com</a>.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p class="motifs" aria-hidden="true"><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span></p>
+    <p class="organisers">
+      <strong>Organisers:</strong> Shaowen Bardzell, Madeline Balaam, Nadia Campo Woytuk
+    </p>
+    <p class="small">A pre-DIS 2027 event · Stockholm · Contact: <a href="mailto:ncampowoytuk@gmail.com">ncampowoytuk@gmail.com</a></p>
+  </footer>
+</body>
+</html>

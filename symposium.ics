@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feminist HCI Midsummer Symposium//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:feminist-hci-midsummer-2027@symposium
+DTSTAMP:20261130T120000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:A Feminist HCI Midsummer Symposium (pre-DIS 2027)
+LOCATION:Digital Futures\, KTH Royal Institute of Technology\, Stockholm\, Sweden
+DESCRIPTION:Save the date! One full day of panels\, short workshops and conversations. Programme and registration details still to come.
+END:VEVENT
+END:VCALENDAR
