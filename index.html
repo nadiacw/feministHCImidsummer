@@ -9,20 +9,11 @@
   <meta name="description" content="Save the date: a pre-DIS 2027 feminist HCI symposium at Digital Futures, KTH, Stockholm, on 24 June 2027.">
 
   <!-- Fonts from Google Fonts:
-       Inclusive Sans for all text, Yarndings 20 (+ Charted) for cross-stitch motifs -->
+       Inclusive Sans for text, Jersey 10 for big headings,
+       Yarndings 20 (+ Charted) for cross-stitch motifs -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Yarndings+20+Charted&family=Jersey+10&display=swap" rel="stylesheet">
-/* Jersey 10 for the big type */
-h1, h2, .big {
-  font-family: "Jersey 10", sans-serif;
-  font-weight: 400;
-  letter-spacing: 0.01em;
-}
-h1 { font-size: clamp(3rem, 1.6rem + 7vw, 7rem); line-height: 0.9; }
-h1 em { font-style: normal; }
-.big { font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
-h2 { font-size: clamp(1.9rem, 1.3rem + 2vw, 2.8rem); }
+  <link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&family=Yarndings+20&family=Yarndings+20+Charted&family=Jersey+10&display=swap" rel="stylesheet">
   <style>
     /* ============================================================
        🎨 COLOURS — Change these lines to re-theme the whole page.
@@ -244,13 +235,24 @@ h2 { font-size: clamp(1.9rem, 1.3rem + 2vw, 2.8rem); }
     footer { padding-top: 3rem; padding-bottom: 2.5rem; }
     footer .motifs { margin-bottom: 1.5rem; }
     .organisers { margin: 0 0 0.5rem; }
-    .small { font-size: 0.9rem; margin: 0; }
+    .small { font-size: 0.9rem; margin: 0 0 0.4rem; }
 
     /* Respect people who have asked their device for less motion */
     @media (prefers-reduced-motion: reduce) {
       .glitch::before, .glitch::after, .ribbon-track { animation: none; }
       .button { transition: none; }
     }
+
+    /* Jersey 10 for the big type */
+    h1, h2, .big {
+      font-family: "Jersey 10", sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+    }
+    h1 { font-size: clamp(3rem, 1.6rem + 7vw, 7rem); line-height: 0.9; }
+    h1 em { font-style: normal; }
+    .big { font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); }
+    h2 { font-size: clamp(1.9rem, 1.3rem + 2vw, 2.8rem); }
   </style>
 </head>
 
@@ -345,16 +347,17 @@ h2 { font-size: clamp(1.9rem, 1.3rem + 2vw, 2.8rem); }
       </section>
     </div>
   </main>
-<p class="small">
-  Type: <a href="https://fonts.google.com/specimen/Inclusive+Sans" target="_blank">Inclusive Sans</a> by Olivia King
-  · <a href="https://fonts.google.com/specimen/Yarndings+20" target="_blank">Yarndings 20 and Jersey 10</a> by Sarah Cadigan-Fried
-</p>
   <footer>
     <p class="motifs" aria-hidden="true"><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span><span>h</span><span>I</span><span>h</span><span>d</span></p>
     <p class="organisers">
       <strong>Organizers:</strong> Nadia Campo Woytuk, Shaowen Bardzell, Madeline Balaam
     </p>
     <p class="small">A pre-DIS 2027 event · Stockholm · Contact: <a href="mailto:ncampowoytuk@gmail.com">ncampowoytuk@gmail.com</a></p>
+    <p class="small">
+      Type: <a href="https://fonts.google.com/specimen/Inclusive+Sans" target="_blank">Inclusive Sans</a> by Olivia King ·
+      <a href="https://fonts.google.com/specimen/Jersey+10" target="_blank">Jersey 10</a> and
+      <a href="https://fonts.google.com/specimen/Yarndings+20" target="_blank">Yarndings 20</a> by Sarah Cadigan-Fried
+    </p>
   </footer>
 </body>
 </html>
